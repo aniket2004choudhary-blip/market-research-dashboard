@@ -25,7 +25,7 @@ CSS = f"""
 html, body, [class*="css"], .stMarkdown, .stText, input, textarea, button, select {{
   font-family: '{BODY_FONT}', system-ui, sans-serif; font-variant-numeric: tabular-nums;
 }}
-.block-container {{ padding-top: 2.2rem; max-width: 1320px; }}
+.block-container {{ padding-top: 4.5rem; max-width: 1320px; }}
 h1, h2, h3 {{ font-family: '{HEAD_FONT}', sans-serif; color: {INK}; letter-spacing: -0.01em; }}
 section[data-testid="stSidebar"] {{ background: {PANEL}; border-right: 1px solid {RULE}; }}
 .readout-title {{ font-family: '{HEAD_FONT}'; font-weight: 800; font-size: 2.4rem; line-height: 1.05;
